@@ -251,7 +251,7 @@ function wrapText(text, maxWidth, fontSpec) {
   const lines = [];
   
   // Daftar kata pendek yang tidak boleh di ujung baris ("dari" dihapus, "Rp" ditambahkan)
-  const shortWordsRegex = /^(di|ke|pada|dalam|untuk|dan|atau|yang|sebagai|oleh|tentang|bagi|kepada|akan|dengan|antara|adalah|Rp)$/i;
+  const shortWordsRegex = /^(di|ke|Rp)$/i;
 
   for (const para of paragraphs) {
     const trimmed = para.trim();
